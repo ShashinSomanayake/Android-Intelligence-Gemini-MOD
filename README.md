@@ -1,4 +1,4 @@
-<h1 align="center">🤖 Android Intelligence (AiMenu)</h1>
+<h1 align="center">🤖 Android Intelligence (Gemini MOD)</h1>
 
 <p align="center">
 A powerful floating AI assistant for Android built entirely with <b>Tasker</b>, bringing 
@@ -316,4 +316,4 @@ Open an issue or submit improvements on GitHub.
 <hr>
 
 <h2 align="center">🤖 Turn your Android into an AI powerhouse</h2>
-<p align="center"><b>Android Intelligence (AiMenu)</b></p>
+<p align="center"><b>Android Intelligence (Gemini MOD)</b></p>
