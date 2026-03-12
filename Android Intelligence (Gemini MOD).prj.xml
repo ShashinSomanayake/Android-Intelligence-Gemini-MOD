@@ -1,0 +1,1730 @@
+<TaskerData sr="" dvi="1" tv="6.6.20">
+	<dmetric>1080.0,2316.0</dmetric>
+	<Project sr="proj0" ve="2">
+		<cdate>1727008196463</cdate>
+		<name>AiMenu</name>
+		<pc>gemini api key</pc>
+		<psort>EnabledAlpha</psort>
+		<scenes>USDS's Gemini MOD</scenes>
+		<tids>613,615,611,610,612,616,614</tids>
+		<Share sr="Share">
+			<b>false</b>
+			<d>&lt;title&gt;Android Intelligence (AiMenu)&lt;/title&gt;
+  &lt;h1&gt;Android Intelligence (AiMenu)&lt;/h1&gt;
+  &lt;p&gt;Powered By Gemini API&lt;/p&gt;
+  &lt;p&gt;Demo: &lt;a href="https://youtu.be/CHPqawsLJG4"&gt;Watch Here&lt;/a&gt;</d>
+			<g>Artificial Intelligence</g>
+			<p>true</p>
+			<t>Setup API Key</t>
+		</Share>
+		<ProfileVariable sr="pv0">
+			<clearout>false</clearout>
+			<exportval></exportval>
+			<immutable>false</immutable>
+			<pvci>true</pvci>
+			<pvd>Enter Gemini Api Key</pvd>
+			<pvdn>Gemini Api</pvdn>
+			<pvid>10</pvid>
+			<pvit>pj</pvit>
+			<pvn>%api</pvn>
+			<pvt>t</pvt>
+			<strout>true</strout>
+		</ProfileVariable>
+	</Project>
+	<Scene sr="sceneUSDS's Gemini MOD">
+		<cdate>1722786514084</cdate>
+		<edate>1773315089846</edate>
+		<gridSize>0</gridSize>
+		<heightLand>1020</heightLand>
+		<heightPort>2299</heightPort>
+		<nme>USDS's Gemini MOD</nme>
+		<widthLand>1080</widthLand>
+		<widthPort>1080</widthPort>
+		<WebElement sr="elements0" ve="2">
+			<flags>4</flags>
+			<geom>0,0,1077,2299,0,0,0,0</geom>
+			<linkclickTask>614</linkclickTask>
+			<Str sr="arg0" ve="3">WebView1</Str>
+			<Int sr="arg1" val="2"/>
+			<Str sr="arg2" ve="3">&lt;!DOCTYPE html&gt;
+&lt;html lang="en"&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8" /&gt;
+  &lt;meta name="viewport" content="width=device-width, initial-scale=1.0" /&gt;
+  &lt;title&gt;Material Writing Tools · Dark&lt;/title&gt;
+  &lt;!-- Font Awesome Icons (same) --&gt;
+  &lt;link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" /&gt;
+  &lt;!-- Google Fonts: Inter &amp; Roboto for modern material look --&gt;
+  &lt;link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600&amp;family=Roboto:wght@400;500;700&amp;display=swap" rel="stylesheet"&gt;
+  &lt;style&gt;
+    /* ----- MODERN DARK MATERIAL DESIGN (refined, no content removed) ----- */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    :root {
+      --font-size-root: 16px;
+      /* dark surface palette */
+      --color-background: #0a0a0c;
+      --color-background-blur: rgba(20, 20, 25, 0.7);
+      --color-background-dark-blur: #1c1c24;
+      --font-family: 'Inter', 'Roboto', system-ui, -apple-system, sans-serif;
+      
+      /* border radius – keep same structure but smoother */
+      --border-radius-large: 2rem;
+      --border-radius-medium: 1.25rem;
+      --border-radius-small: 1rem;
+      
+      /* spacing (preserved but can be finer) */
+      --padding-large: 1rem;
+      --padding-medium: 0.6rem;
+      --padding-small: 0.4rem;
+      
+      --icon-size-small: 1rem;
+      --icon-size-medium: 1.35rem;
+      --icon-size-large: 1.65rem;
+      
+      --font-size-small: 0.9rem;
+      --font-size-medium: 1rem;
+      --font-size-large: 1.6rem;
+      --gap-small: 0.6rem;
+      
+      --color-divider: rgba(255, 255, 255, 0.08);
+      
+      /* Material You dynamic colors – dark themed */
+      --color-primary: #d0bcff;        /* soft lavender */
+      --color-primary-variant: #9a82db;
+      --color-secondary: #b4f0b0;       /* soft mint */
+      --color-secondary-variant: #5be0a5;
+      --color-error: #ffb4ab;
+      
+      --color-on-primary: #1e1a2b;
+      --color-on-secondary: #1a2a1f;
+      --color-on-error: #330101;
+      
+      /* surfaces */
+      --color-surface: #1e1e2b;
+      --color-on-surface: #f0f0f4;
+      --color-surface-variant: #2c2c3a;
+      --color-on-surface-variant: #dbdbe5;
+      
+      /* gradients – more subtle, modern */
+      --gradient-start: #a88beb;
+      --gradient-end: #6fc2b0;
+      
+      /* elevation / shadows */
+      --shadow-elevation-1: 0 4px 12px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.02);
+      --shadow-elevation-2: 0 8px 20px rgba(0, 0, 0, 0.6);
+    }
+
+    body {
+      background: var(--color-background);
+      font-family: var(--font-family);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      color: var(--color-on-surface);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* ----- MAIN MENU CARD (glass + gradient border) ----- */
+    .menu {
+      width: 97%;
+      max-width: 640px;
+      max-height: 82vh;                 /* slight more height */
+      overflow-y: auto;
+      padding: var(--padding-large) var(--padding-large) calc(var(--padding-large)*1.5);
+      border-radius: var(--border-radius-large) var(--border-radius-large) 0 0;
+      background: transparent;            /* let ::after show */
+      color: var(--color-on-surface);
+      display: grid;
+      grid-template-rows: auto auto auto 1fr;  /* (header, response, input, sections) */
+      gap: var(--gap-small);
+      position: fixed;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%) translateY(-100%);
+      animation: slide-down 0.45s cubic-bezier(0.2, 0.9, 0.3, 1) forwards;
+      box-shadow: var(--shadow-elevation-1);
+      scrollbar-width: thin;
+      scrollbar-color: var(--color-primary) var(--color-surface-variant);
+    }
+
+    /* custom scrollbar */
+    .menu::-webkit-scrollbar {
+      width: 6px;
+    }
+    .menu::-webkit-scrollbar-track {
+      background: var(--color-surface-variant);
+      border-radius: 12px;
+    }
+    .menu::-webkit-scrollbar-thumb {
+      background: var(--color-primary);
+      border-radius: 12px;
+    }
+
+    /* gradient animated border (more refined) */
+    .menu::before {
+      content: '';
+      position: absolute;
+      top: -4px;
+      left: -4px;
+      right: -4px;
+      bottom: -4px;
+      border-radius: calc(var(--border-radius-large) + 4px) calc(var(--border-radius-large) + 4px) 0 0;
+      background: linear-gradient(
+        125deg,
+        #8f6ce0,
+        #b36cd9,
+        #6fbfb0,
+        #a58ce0,
+        #cf94d8,
+        #62b8aa
+      );
+      background-size: 300% 300%;
+      filter: blur(16px);
+      opacity: 0.5;
+      animation: border-flow 8s ease infinite;
+      z-index: -2;
+    }
+
+    /* frosted dark surface */
+    .menu::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      border-radius: var(--border-radius-large) var(--border-radius-large) 0 0;
+      background: rgba(22, 22, 30, 0.85);
+      backdrop-filter: blur(20px) saturate(160%);
+      -webkit-backdrop-filter: blur(20px) saturate(160%);
+      border: 1px solid rgba(255, 255, 255, 0.05);
+      border-bottom: none;
+      box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.02);
+      z-index: -1;
+    }
+
+    @keyframes border-flow {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    @keyframes slide-down {
+      0% { transform: translateX(-50%) translateY(-100%); }
+      100% { transform: translateX(-50%) translateY(0); }
+    }
+
+    /* ----- HEADER (modern) ----- */
+    .menu__header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 0.25rem;
+      padding: 0 0.2rem;
+    }
+
+    .menu__title {
+      font-size: var(--font-size-large);
+      font-weight: 600;
+      background: linear-gradient(130deg, #e2c9ff, #9bd7cf);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      letter-spacing: -0.01em;
+    }
+
+    .menu__close-button {
+      font-size: 1.4rem;
+      cursor: pointer;
+      background: var(--color-surface-variant);
+      color: #f0eaff;
+      border-radius: 50%;
+      width: 2.6rem;
+      height: 2.6rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 1px solid rgba(255,255,255,0.05);
+      transition: all 0.2s ease;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+    }
+    .menu__close-button:hover {
+      background: #3d3d52;
+      transform: scale(1.03);
+      border-color: var(--color-primary);
+    }
+    .menu__close-button:active {
+      transform: scale(0.96);
+    }
+
+    /* ----- RESPONSE CARD (elegant) ----- */
+    .response {
+      display: none;
+      background: rgba(20, 20, 28, 0.7);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-radius: var(--border-radius-medium);
+      padding: 1rem 1rem 0.5rem 1rem;
+      max-height: 0;
+      opacity: 0;
+      overflow-y: auto;
+      transition: max-height 0.4s ease-in-out, opacity 0.3s ease, margin 0.2s;
+      border: 1px solid rgba(255,255,255,0.05);
+      box-shadow: inset 0 1px 2px rgba(0,0,0,0.5);
+    }
+
+    .response.show {
+      display: block;
+      max-height: 260px;          /* room for items */
+      opacity: 1;
+      margin: 0.25rem 0 0.75rem 0;
+    }
+
+    .response_text {
+      font-size: var(--font-size-small);
+      line-height: 1.5;
+      color: #e0def7;
+      display: flex;
+      flex-direction: column;
+      gap: 0.6rem;
+    }
+
+    .response_item {
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: var(--border-radius-small);
+      background: rgba(255,255,255,0.02);
+      padding: 0.8rem 1rem;
+      margin: 0.3rem 0;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.5rem;
+      backdrop-filter: blur(4px);
+      transition: background 0.2s;
+    }
+    .response_item:hover {
+      background: rgba(255,255,255,0.04);
+    }
+
+    .response_item span {
+      flex: 1;
+      font-size: 0.9rem;
+      word-break: break-word;
+    }
+
+    .response_buttons {
+      display: flex;
+      gap: 0.4rem;
+    }
+
+    .response_button {
+      background: transparent;
+      border: none;
+      cursor: pointer;
+      padding: 0.4rem 0.6rem;
+      border-radius: 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s, transform 0.15s;
+      color: #cccae3;
+    }
+    .response_button:hover {
+      background: rgba(255,255,255,0.1);
+      color: white;
+      transform: scale(1.05);
+    }
+    .response_button svg {
+      fill: currentColor;
+      width: 20px;
+      height: 20px;
+    }
+
+    /* ----- INPUT CONTAINER (material filled) ----- */
+    .menu__input-container {
+      display: flex;
+      align-items: center;
+      background: #2b2936;
+      border-radius: 2rem;
+      padding: 0.2rem 0.2rem 0.2rem 1.2rem;
+      border: 1px solid rgba(255,255,255,0.05);
+      transition: background 0.2s, border-color 0.2s, box-shadow 0.2s;
+      margin: 0.5rem 0 0.2rem;
+    }
+    .menu__input-container:focus-within {
+      background: #32303f;
+      border-color: var(--color-primary);
+      box-shadow: 0 0 0 3px rgba(208, 188, 255, 0.15);
+    }
+
+    .menu__icon-left {
+      font-size: 1rem;
+      color: var(--color-primary);
+      opacity: 0.8;
+      margin-right: 0.5rem;
+    }
+
+    .menu__input {
+      flex: 1;
+      border: none;
+      background: transparent;
+      font-size: 1rem;
+      padding: 0.9rem 0.5rem;
+      color: var(--color-on-surface);
+      outline: none;
+      font-weight: 400;
+    }
+    .menu__input::placeholder {
+      color: #9d9bb5;
+      font-weight: 300;
+      font-size: 0.95rem;
+    }
+
+    .menu__icon-right {
+      cursor: pointer;
+      background: var(--color-primary);
+      color: #1a1a25;
+      font-size: 1rem;
+      padding: 0.8rem 1.1rem;
+      border-radius: 2rem;
+      margin: 0.2rem;
+      transition: 0.15s;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+    }
+    .menu__icon-right:hover {
+      background: #c7b0ff;
+      transform: scale(0.97);
+    }
+
+    /* ----- DIVIDER (soft) ----- */
+    .menu__divider {
+      border: none;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+      margin: 0.75rem 0 1rem;
+    }
+
+    /* ----- SECTIONS (actions, styles, formats) – modern cards grid ----- */
+    .menu__actions,
+    .menu__styles,
+    .menu__formats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+      gap: 0.7rem;
+      margin-top: 0.25rem;
+    }
+
+    /* Base button style (material rounded) */
+    .menu__action,
+    .menu__style,
+    .menu__format {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      background: rgba(40, 40, 52, 0.6);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      color: var(--color-on-surface-variant);
+      border-radius: 1.2rem;
+      padding: 0.8rem 0.2rem;
+      border: 1px solid rgba(255,255,255,0.03);
+      cursor: pointer;
+      transition: background 0.2s, transform 0.15s, border-color 0.2s, box-shadow 0.2s;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      font-weight: 500;
+    }
+
+    .menu__action:hover,
+    .menu__style:hover,
+    .menu__format:hover {
+      background: #3c3a4c;
+      border-color: rgba(208, 188, 255, 0.3);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 20px -8px rgba(0,0,0,0.6);
+    }
+
+    .menu__action:active,
+    .menu__style:active,
+    .menu__format:active {
+      transform: scale(0.97);
+      background: #2f2d3f;
+      transition: 0.05s;
+    }
+
+    /* icons inside buttons */
+    .menu__action-icon,
+    .menu__style-icon,
+    .menu__format-icon {
+      font-size: 1.5rem;
+      margin-bottom: 0.4rem;
+      color: var(--color-primary);
+      background: rgba(0,0,0,0.2);
+      border-radius: 50%;
+      padding: 0.6rem;
+      width: 2.8rem;
+      height: 2.8rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s;
+    }
+
+    .menu__action:hover .menu__action-icon,
+    .menu__style:hover .menu__style-icon,
+    .menu__format:hover .menu__format-icon {
+      background: rgba(255,255,255,0.1);
+    }
+
+    .menu__action-text,
+    .menu__style-text,
+    .menu__format-text {
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+      color: #eceaff;
+      text-align: center;
+      word-break: break-word;
+    }
+
+    /* subtle different for formats */
+    .menu__formats .menu__format-icon {
+      color: var(--gradient-end);
+    }
+
+    /* focus outline for accessibility */
+    .menu__action:focus-visible,
+    .menu__style:focus-visible,
+    .menu__format:focus-visible,
+    .menu__close-button:focus-visible {
+      outline: 2px solid var(--color-primary);
+      outline-offset: 2px;
+    }
+
+    /* responsive adjustments */
+    @media (min-width: 600px) {
+      .menu__action-text,
+      .menu__style-text,
+      .menu__format-text {
+        font-size: 0.9rem;
+      }
+      .menu__action-icon,
+      .menu__style-icon,
+      .menu__format-icon {
+        font-size: 1.7rem;
+      }
+    }
+
+    /* everything preserved – no element removed */
+  &lt;/style&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;div class="menu"&gt;
+    &lt;header class="menu__header"&gt;
+      &lt;!-- refined title (more professional) --&gt;
+      &lt;h1 class="menu__title"&gt;USDS's Gemini MOD&lt;/h1&gt;
+      &lt;button class="menu__close-button" aria-label="Close menu" onclick="destroyScene('AIMenu')"&gt;
+        &lt;i class="fas fa-times"&gt;&lt;/i&gt;
+      &lt;/button&gt;
+    &lt;/header&gt;
+
+    &lt;!-- response area (same structure) --&gt;
+    &lt;div class="response"&gt;
+      &lt;span class="response_text"&gt;
+        &lt;!-- sample content will be replaced by JS --&gt;
+        Lorem Ipsum is simply dummy text of the printingLorem Ipsum is simply dummummy text ever since the 1500s...
+      &lt;/span&gt;
+      &lt;div class="response_buttons"&gt;&lt;/div&gt;
+    &lt;/div&gt;
+
+    &lt;!-- input container (professional placeholder) --&gt;
+    &lt;div class="menu__input-container"&gt;
+      &lt;i class="fas fa-pencil-alt menu__icon-left"&gt;&lt;/i&gt;
+      &lt;input type="text" id="taskInput" onkeypress="handleKeyPress(event)" class="menu__input" 
+             placeholder="Paste or write your text here..." aria-label="Your draft"&gt;
+      &lt;i class="fas fa-paper-plane menu__icon-right" onclick="sendInput()"&gt;&lt;/i&gt;
+    &lt;/div&gt;
+
+    &lt;hr class="menu__divider" /&gt;
+
+    &lt;!-- actions (refined labels) --&gt;
+    &lt;section class="menu__actions"&gt;
+      &lt;button class="menu__action" aria-label="Proofread text" 
+              onclick="launchTask('Proofread the following text, correcting any spelling, grammar, or punctuation errors while maintaining the original meaning:')"&gt;
+        &lt;i class="fas fa-spell-check menu__action-icon"&gt;&lt;/i&gt;
+        &lt;span class="menu__action-text"&gt;Proofread&lt;/span&gt;
+      &lt;/button&gt;
+      &lt;button class="menu__action" aria-label="Rewrite content" 
+              onclick="launchTask('Rewrite the following text to improve clarity and flow while preserving the core message')"&gt;
+        &lt;i class="fas fa-sync-alt menu__action-icon"&gt;&lt;/i&gt;
+        &lt;span class="menu__action-text"&gt;Rewrite&lt;/span&gt;
+      &lt;/button&gt;
+    &lt;/section&gt;
+
+    &lt;!-- styles (professional tone labels) --&gt;
+    &lt;section class="menu__styles"&gt;
+      &lt;button class="menu__style" aria-label="Friendly tone" 
+              onclick="launchTask('Rewrite the following text in a more friendly and approachable tone')"&gt;
+        &lt;i class="fas fa-smile-beam menu__style-icon"&gt;&lt;/i&gt;
+        &lt;span class="menu__style-text"&gt;Friendly&lt;/span&gt;
+      &lt;/button&gt;
+      &lt;button class="menu__style" aria-label="Professional tone" 
+              onclick="launchTask('Revise the following text to adopt a more professional and formal tone')"&gt;
+        &lt;i class="fas fa-briefcase menu__style-icon"&gt;&lt;/i&gt;
+        &lt;span class="menu__style-text"&gt;Professional&lt;/span&gt;
+      &lt;/button&gt;
+      &lt;button class="menu__style" aria-label="Concise version" 
+              onclick="launchTask('Condense the following text to make it more concise while retaining the key information')"&gt;
+        &lt;i class="fas fa-compress-arrows-alt menu__style-icon"&gt;&lt;/i&gt;
+        &lt;span class="menu__style-text"&gt;Concise&lt;/span&gt;
+      &lt;/button&gt;
+    &lt;/section&gt;
+
+    &lt;!-- formats (polished naming) --&gt;
+    &lt;section class="menu__formats"&gt;
+      &lt;button class="menu__format" aria-label="Generate summary" 
+              onclick="launchTask('Provide a brief summary of the main points in the following text')"&gt;
+        &lt;i class="fas fa-file-alt menu__format-icon"&gt;&lt;/i&gt;
+        &lt;span class="menu__format-text"&gt;Summarize&lt;/span&gt;
+      &lt;/button&gt;
+      &lt;button class="menu__format" aria-label="Extract key points" 
+              onclick="launchTask('Extract and list the key points from the following text')"&gt;
+        &lt;i class="fas fa-key menu__format-icon"&gt;&lt;/i&gt;
+        &lt;span class="menu__format-text"&gt;Key Points&lt;/span&gt;
+      &lt;/button&gt;
+      &lt;button class="menu__format" aria-label="Convert to table" 
+              onclick="launchTask('Organize the information in the following text into a clear, structured table format')"&gt;
+        &lt;i class="fas fa-table menu__format-icon"&gt;&lt;/i&gt;
+        &lt;span class="menu__format-text"&gt;Table&lt;/span&gt;
+      &lt;/button&gt;
+      &lt;button class="menu__format" aria-label="Create bullet list" 
+              onclick="launchTask('Convert the following text into a well-structured bullet point list')"&gt;
+        &lt;i class="fas fa-list menu__format-icon"&gt;&lt;/i&gt;
+        &lt;span class="menu__format-text"&gt;Bullet List&lt;/span&gt;
+      &lt;/button&gt;
+    &lt;/section&gt;
+  &lt;/div&gt;
+
+  &lt;script&gt;
+    // PRESERVED FULL ORIGINAL FUNCTIONALITY + refined wording (no logic removed)
+    document.addEventListener("DOMContentLoaded", function () {
+      const input = document.querySelector(".menu__input");
+      const placeholderText = input.getAttribute("placeholder"); // "Paste or write your text here..."
+      let placeholderIndex = 0;
+      let placeholderInterval;
+
+      function typePlaceholder() {
+        if (placeholderIndex &lt; placeholderText.length) {
+          input.setAttribute(
+            "placeholder",
+            placeholderText.substring(0, placeholderIndex + 1)
+          );
+          placeholderIndex++;
+        } else {
+          clearInterval(placeholderInterval);
+        }
+      }
+
+      function startTyping() {
+        placeholderInterval = setInterval(typePlaceholder, 40);
+      }
+
+      function stopTyping() {
+        clearInterval(placeholderInterval);
+        input.setAttribute("placeholder", placeholderText);
+      }
+
+      input.addEventListener("focus", () =&gt; {
+        input.setAttribute("placeholder", "");
+        clearInterval(placeholderInterval);
+      });
+
+      input.addEventListener("blur", () =&gt; {
+        stopTyping();
+      });
+
+      const menu = document.querySelector(".menu");
+      menu.addEventListener("animationend", () =&gt; {
+        startTyping();
+      });
+    });
+
+    // Tasker communication functions – unchanged except polite messages
+    function launchTask(taskName, text = "") {
+      const input = document.getElementById("taskInput");
+      const inputText = input.value;
+
+      if (inputText.trim() === "") {
+        console.log("Input is empty. Please enter some text.");
+        input.placeholder = "✨ Type or paste something first";
+
+        setTimeout(() =&gt; {
+          input.placeholder = "Paste or write your text here...";
+        }, 2500);
+        return;
+      }
+
+      window.location.href = "Prompt:::" + inputText + ":::" + taskName;
+      document.getElementById("taskInput").value = "";
+    }
+
+    function launchMiniTask(taskName, item) {
+      if (taskName === "Say") {
+        say(item); // assume Tasker function
+        return;
+      }
+      if (taskName === "Copy") {
+        window.location.href = "Copy" + ":::" + item;
+        return;
+      }
+    }
+
+    function handleKeyPress(event) {
+      if (event.key === "Enter") {
+        sendInput();
+      }
+    }
+
+    function sendInput() {
+      const input = document.getElementById("taskInput");
+      const inputText = input.value;
+
+      if (inputText.trim() === "") {
+        console.log("Input is empty.");
+        input.placeholder = "✏️ Cannot be empty";
+
+        setTimeout(() =&gt; {
+          input.placeholder = "Paste or write your text here...";
+        }, 2500);
+        return;
+      }
+
+      const taskName = "";
+      window.location.href = "Prompt:::" + inputText + "" + taskName;
+      document.getElementById("taskInput").value = "";
+    }
+
+    // Response display (same logic, but with nicer styling)
+    const responseSection = document.querySelector(".response");
+    const responseText = document.querySelector(".response_text");
+
+    function displayResponses(returnValue) {
+      const responseText = document.querySelector(".response_text");
+      responseText.innerHTML = ""; // clear
+
+      returnValue.forEach((item) =&gt; {
+        const responseContainer = document.createElement("div");
+        responseContainer.classList.add("response_item");
+
+        const responseTextSpan = document.createElement("span");
+        responseTextSpan.innerHTML = item.replace(/\n/g, "&lt;br&gt;");
+        responseContainer.appendChild(responseTextSpan);
+
+        const buttonContainer = document.createElement("div");
+        buttonContainer.classList.add("response_buttons");
+
+        const sayButton = document.createElement("button");
+        sayButton.classList.add("response_button");
+        sayButton.setAttribute("aria-label", "Say");
+        sayButton.innerHTML = `
+          &lt;svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="currentColor"&gt;
+            &lt;path d="M640-440v-80h160v80H640Zm48 280-128-96 48-64 128 96-48 64Zm-80-480-48-64 128-96 48 64-128 96ZM120-360v-240h160l200-200v640L280-360H120Zm280-246-86 86H200v80h114l86 86v-252ZM300-480Z"/&gt;
+          &lt;/svg&gt;`;
+        sayButton.onclick = () =&gt; launchMiniTask("Say", item);
+
+        const copyButton = document.createElement("button");
+        copyButton.classList.add("response_button");
+        copyButton.setAttribute("aria-label", "Copy");
+        copyButton.innerHTML = `
+          &lt;svg xmlns="http://www.w3.org/2000/svg" height="20px" viewBox="0 -960 960 960" width="20px" fill="currentColor"&gt;
+            &lt;path d="M360-240q-33 0-56.5-23.5T280-320v-480q0-33 23.5-56.5T360-880h360q33 0 56.5 23.5T800-800v480q0 33-23.5 56.5T720-240H360Zm0-80h360v-480H360v480ZM200-80q-33 0-56.5-23.5T120-160v-560h80v560h440v80H200Zm160-240v-480 480Z"/&gt;
+          &lt;/svg&gt;`;
+        copyButton.onclick = () =&gt; launchMiniTask("Copy", item);
+
+        buttonContainer.appendChild(sayButton);
+        buttonContainer.appendChild(copyButton);
+        responseContainer.appendChild(buttonContainer);
+        responseText.appendChild(responseContainer);
+      });
+
+      if (returnValue.length &gt; 0) {
+        responseSection.style.display = "block";
+        // trigger reflow for animation
+        responseSection.offsetHeight;
+        responseSection.classList.add("show");
+      }
+    }
+
+    // Tasker polling (unchanged)
+    setInterval(function () {
+      let returnValue =  window.global ? window.global("RETURN") : null; // safe fallback (Tasker provides global)
+      // some environments: global might be bound; we keep as original.
+      if (typeof global !== "undefined") {
+        returnValue = global("RETURN");
+      } else {
+        // for testing outside Tasker, silent
+        returnValue = null;
+      }
+
+      if (returnValue) {
+        returnValue = returnValue.split("::::");
+        displayResponses(returnValue);
+      }
+    }, 200);
+  &lt;/script&gt;
+&lt;/body&gt;
+&lt;/html&gt;</Str>
+			<Int sr="arg3" val="1"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="0"/>
+			<Int sr="arg6" val="0"/>
+			<Int sr="arg7" val="0"/>
+			<Str sr="arg8" ve="3"/>
+			<RectElement sr="background">
+				<flags>4</flags>
+				<geom>-1,-1,-1,-1,-1,-1,-1,-1</geom>
+				<Str sr="arg0" ve="3"/>
+				<Int sr="arg1" val="0"/>
+				<Str sr="arg2" ve="3">#00000000</Str>
+				<Str sr="arg3" ve="3"/>
+				<Int sr="arg4" val="0"/>
+				<Str sr="arg5" ve="3">#FF000000</Str>
+				<Int sr="arg6" val="0"/>
+				<Int sr="arg7" val="0"/>
+			</RectElement>
+			<LinkClickFilter sr="filter0"/>
+		</WebElement>
+		<PropertiesElement sr="props">
+			<Int sr="arg0" val="1"/>
+			<Int sr="arg1" val="0"/>
+			<Str sr="arg2" ve="3">#00FFFFFF</Str>
+			<Int sr="arg3" val="0"/>
+			<Str sr="arg4" ve="3">AIMenu</Str>
+			<Str sr="arg5" ve="3"/>
+			<Img sr="arg6" ve="2"/>
+			<Str sr="arg7" ve="3"/>
+		</PropertiesElement>
+	</Scene>
+	<Task sr="task610">
+		<cdate>1689141572729</cdate>
+		<edate>1767079997646</edate>
+		<id>610</id>
+		<nme>Clear Old Chat</nme>
+		<pri>100</pri>
+		<Action sr="act0" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%jsonPath</Str>
+			<Str sr="arg1" ve="3">Tasker/TextFile/AI/LOG/ContinueChat/ContinuesChatJson.txt</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act1" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%conversation</Str>
+			<Str sr="arg1" ve="3">Tasker/TextFile/AI/LOG/ContinueChat/conversation.txt</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act2" ve="7">
+			<code>342</code>
+			<Int sr="arg0" val="5"/>
+			<Str sr="arg1" ve="3">%jsonPath</Str>
+			<Str sr="arg2" ve="3">%json</Str>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="1"/>
+		</Action>
+		<Action sr="act3" ve="7">
+			<code>342</code>
+			<Int sr="arg0" val="5"/>
+			<Str sr="arg1" ve="3">%conversation</Str>
+			<Str sr="arg2" ve="3">%conv</Str>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="1"/>
+		</Action>
+		<Action sr="act4" ve="7">
+			<code>37</code>
+			<coll>false</coll>
+			<ConditionList sr="if">
+				<bool0>And</bool0>
+				<Condition sr="c0" ve="3">
+					<lhs>%json</lhs>
+					<op>2</op>
+					<rhs>true</rhs>
+				</Condition>
+				<Condition sr="c1" ve="3">
+					<lhs>%conv</lhs>
+					<op>2</op>
+					<rhs>true</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act5" ve="7">
+			<code>406</code>
+			<Str sr="arg0" ve="3">%jsonPath</Str>
+			<Int sr="arg1" val="0"/>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="1"/>
+		</Action>
+		<Action sr="act6" ve="7">
+			<code>406</code>
+			<Str sr="arg0" ve="3">%conversation</Str>
+			<Int sr="arg1" val="0"/>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="1"/>
+		</Action>
+		<Action sr="act7" ve="7">
+			<code>38</code>
+		</Action>
+	</Task>
+	<Task sr="task611">
+		<cdate>1688385870474</cdate>
+		<edate>1773315192341</edate>
+		<id>611</id>
+		<nme>Gemini Continuous Chat</nme>
+		<pri>100</pri>
+		<Action sr="act0" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%prompt</Str>
+			<Str sr="arg1" ve="3">%par1</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%par1</lhs>
+					<op>12</op>
+					<rhs></rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act1" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%jsonPath</Str>
+			<Str sr="arg1" ve="3">Tasker/TextFile/AI/LOG/ContinueChat/ContinuesChatJson.txt</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act10" ve="7">
+			<code>406</code>
+			<Str sr="arg0" ve="3">%conversation</Str>
+			<Int sr="arg1" val="0"/>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="1"/>
+		</Action>
+		<Action sr="act11" ve="7">
+			<code>548</code>
+			<Str sr="arg0" ve="3">Old chat Deleted.</Str>
+			<Int sr="arg1" val="0"/>
+			<Str sr="arg10" ve="3"/>
+			<Int sr="arg11" val="1"/>
+			<Int sr="arg12" val="0"/>
+			<Str sr="arg13" ve="3"/>
+			<Int sr="arg14" val="0"/>
+			<Str sr="arg15" ve="3"/>
+			<Int sr="arg2" val="0"/>
+			<Str sr="arg3" ve="3"/>
+			<Str sr="arg4" ve="3"/>
+			<Str sr="arg5" ve="3"/>
+			<Str sr="arg6" ve="3"/>
+			<Str sr="arg7" ve="3"/>
+			<Str sr="arg8" ve="3"/>
+			<Int sr="arg9" val="1"/>
+		</Action>
+		<Action sr="act12" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act13" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act14" ve="7">
+			<code>360</code>
+			<label>start chat</label>
+			<Bundle sr="arg0">
+				<Vals sr="val">
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES>&lt;StringArray sr=""&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;%input
+Input
+The text that was inserted in the dialog&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;&lt;/StringArray&gt;</net.dinglisch.android.tasker.RELEVANT_VARIABLES>
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>[Ljava.lang.String;</net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>
+				</Vals>
+			</Bundle>
+			<Str sr="arg1" ve="3">Chat with Gemini ai</Str>
+			<Str sr="arg2" ve="3">Gemini: %response</Str>
+			<Str sr="arg3" ve="3"/>
+			<Int sr="arg4" val="30"/>
+			<Str sr="arg5" ve="3"/>
+			<Int sr="arg6" val="0"/>
+			<Int sr="arg7" val="0"/>
+			<Str sr="arg8" ve="3"/>
+		</Action>
+		<Action sr="act15" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%prompt</Str>
+			<Str sr="arg1" ve="3">%input</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act16" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act17" ve="7">
+			<code>410</code>
+			<label>set user msg</label>
+			<Str sr="arg0" ve="3">%jsonPath</Str>
+			<Str sr="arg1" ve="3">       {
+            "role": "user",
+            "parts": [
+                {
+                    "text": "%prompt"
+                }
+            ]
+        }</Str>
+			<Int sr="arg2" val="1"/>
+			<Int sr="arg3" val="1"/>
+		</Action>
+		<Action sr="act18" ve="7">
+			<code>37</code>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%conv</lhs>
+					<op>2</op>
+					<rhs>true</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act19" ve="7">
+			<code>410</code>
+			<label>set conversation model. push user</label>
+			<Str sr="arg0" ve="3">%conversation</Str>
+			<Str sr="arg1" ve="3">::::Me: %prompt
+</Str>
+			<Int sr="arg2" val="1"/>
+			<Int sr="arg3" val="1"/>
+		</Action>
+		<Action sr="act2" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%conversation</Str>
+			<Str sr="arg1" ve="3">Tasker/TextFile/AI/LOG/ContinueChat/conversation.txt</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act20" ve="7">
+			<code>43</code>
+		</Action>
+		<Action sr="act21" ve="7">
+			<code>410</code>
+			<label>set conversation model. push user</label>
+			<Str sr="arg0" ve="3">%conversation</Str>
+			<Str sr="arg1" ve="3">Me: %prompt
+</Str>
+			<Int sr="arg2" val="1"/>
+			<Int sr="arg3" val="1"/>
+		</Action>
+		<Action sr="act22" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act23" ve="7">
+			<code>417</code>
+			<Str sr="arg0" ve="3">%jsonPath</Str>
+			<Str sr="arg1" ve="3">%ContSend</Str>
+			<Int sr="arg2" val="1"/>
+		</Action>
+		<Action sr="act24" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%Send</Str>
+			<Str sr="arg1" ve="3">%ContSend</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act25" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%SendToAi</Str>
+			<Str sr="arg1" ve="3">{
+    "contents": [
+%Send
+    ]
+}</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act26" ve="7">
+			<code>339</code>
+			<label>continue chat</label>
+			<on>false</on>
+			<Bundle sr="arg0">
+				<Vals sr="val">
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES>&lt;StringArray sr=""&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;%http_cookies
+Cookies
+The cookies the server sent in the response in the Cookie:COOKIE_VALUE format. You can use this directly in the 'Headers' field of the HTTP Request action&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES1&gt;%http_file_output
+File Output
+Will always contain the file's full path even if you specified a directory as the File to save.&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES1&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES2&gt;%http_response_code
+Response Code
+The HTTP Code the server responded&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES2&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES3&gt;%http_headers()
+Response Headers
+The HTTP Headers the server sent in the response. Each header is in the 'key:value' format&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES3&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES4&gt;%http_response_length
+Response Length
+The size of the response in bytes&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES4&gt;&lt;/StringArray&gt;</net.dinglisch.android.tasker.RELEVANT_VARIABLES>
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>[Ljava.lang.String;</net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>
+				</Vals>
+			</Bundle>
+			<Int sr="arg1" val="1"/>
+			<Int sr="arg10" val="0"/>
+			<Int sr="arg11" val="0"/>
+			<Int sr="arg12" val="1"/>
+			<Str sr="arg2" ve="3">https://generativelanguage.googleapis.com/v1beta/models/gemini-pro:generateContent?key=%api</Str>
+			<Str sr="arg3" ve="3">Content-Type:application/json</Str>
+			<Str sr="arg4" ve="3"/>
+			<Str sr="arg5" ve="3">%SendToAi</Str>
+			<Str sr="arg6" ve="3"/>
+			<Str sr="arg7" ve="3">Tasker/TextFile/AI/LOG/ContinueChat/Response.txt</Str>
+			<Int sr="arg8" val="30"/>
+			<Int sr="arg9" val="0"/>
+		</Action>
+		<Action sr="act27" ve="7">
+			<code>1541280711</code>
+			<Bundle sr="arg0">
+				<Vals sr="val">
+					<com.twofortyfouram.locale.intent.extra.BLURB>Google AI API key: (add you api here)
+Gemini Model: gemini-2.5-flash-lite
+Prompt for Gemini API: %SendToAi</com.twofortyfouram.locale.intent.extra.BLURB>
+					<com.twofortyfouram.locale.intent.extra.BLURB-type>java.lang.String</com.twofortyfouram.locale.intent.extra.BLURB-type>
+					<gemini_api_key>(add you api here)</gemini_api_key>
+					<gemini_api_key-type>java.lang.String</gemini_api_key-type>
+					<gemini_model>gemini-2.5-flash-lite</gemini_model>
+					<gemini_model-type>java.lang.String</gemini_model-type>
+					<gemini_prompt>%SendToAi</gemini_prompt>
+					<gemini_prompt-type>java.lang.String</gemini_prompt-type>
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES>&lt;StringArray sr=""&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;%gemini_text
+Generated text from Gemini
+&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES1&gt;%err
+Error Code
+If there's an error, contains an error code&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES1&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES2&gt;%errmsg
+Error Message
+If there's an error, contains an error message&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES2&gt;&lt;/StringArray&gt;</net.dinglisch.android.tasker.RELEVANT_VARIABLES>
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>[Ljava.lang.String;</net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>
+					<net.dinglisch.android.tasker.extras.ACTION_INPUT_CLASS>dev.meinside.taskergeminiplugin.text.Input</net.dinglisch.android.tasker.extras.ACTION_INPUT_CLASS>
+					<net.dinglisch.android.tasker.extras.ACTION_INPUT_CLASS-type>java.lang.String</net.dinglisch.android.tasker.extras.ACTION_INPUT_CLASS-type>
+					<net.dinglisch.android.tasker.extras.ACTION_RUNNER_CLASS>dev.meinside.taskergeminiplugin.text.Runner</net.dinglisch.android.tasker.extras.ACTION_RUNNER_CLASS>
+					<net.dinglisch.android.tasker.extras.ACTION_RUNNER_CLASS-type>java.lang.String</net.dinglisch.android.tasker.extras.ACTION_RUNNER_CLASS-type>
+					<net.dinglisch.android.tasker.extras.EXTRA_WAS_CONFIGURED_BEFORE>true</net.dinglisch.android.tasker.extras.EXTRA_WAS_CONFIGURED_BEFORE>
+					<net.dinglisch.android.tasker.extras.EXTRA_WAS_CONFIGURED_BEFORE-type>java.lang.Boolean</net.dinglisch.android.tasker.extras.EXTRA_WAS_CONFIGURED_BEFORE-type>
+					<net.dinglisch.android.tasker.extras.VARIABLE_REPLACE_KEYS>gemini_api_key gemini_model gemini_prompt</net.dinglisch.android.tasker.extras.VARIABLE_REPLACE_KEYS>
+					<net.dinglisch.android.tasker.extras.VARIABLE_REPLACE_KEYS-type>java.lang.String</net.dinglisch.android.tasker.extras.VARIABLE_REPLACE_KEYS-type>
+					<net.dinglisch.android.tasker.subbundled>true</net.dinglisch.android.tasker.subbundled>
+					<net.dinglisch.android.tasker.subbundled-type>java.lang.Boolean</net.dinglisch.android.tasker.subbundled-type>
+				</Vals>
+			</Bundle>
+			<Str sr="arg1" ve="3">dev.meinside.taskergeminiplugin</Str>
+			<Str sr="arg2" ve="3">dev.meinside.taskergeminiplugin.text.ActivityConfig</Str>
+			<Int sr="arg3" val="60"/>
+			<Int sr="arg4" val="1"/>
+		</Action>
+		<Action sr="act28" ve="7">
+			<code>410</code>
+			<Str sr="arg0" ve="3">Tasker/TextFile/AI/LOG/ContinueChat/Response.txt</Str>
+			<Str sr="arg1" ve="3">%gemini_text</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="1"/>
+		</Action>
+		<Action sr="act29" ve="7">
+			<code>417</code>
+			<Str sr="arg0" ve="3">%jsonPath</Str>
+			<Str sr="arg1" ve="3">%out</Str>
+			<Int sr="arg2" val="1"/>
+		</Action>
+		<Action sr="act3" ve="7">
+			<code>342</code>
+			<Int sr="arg0" val="5"/>
+			<Str sr="arg1" ve="3">%conversation</Str>
+			<Str sr="arg2" ve="3">%conv</Str>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="1"/>
+		</Action>
+		<Action sr="act30" ve="7">
+			<code>417</code>
+			<Str sr="arg0" ve="3">Tasker/TextFile/AI/LOG/ContinueChat/Response.txt</Str>
+			<Str sr="arg1" ve="3">%out</Str>
+			<Int sr="arg2" val="1"/>
+		</Action>
+		<Action sr="act31" ve="7">
+			<code>547</code>
+			<on>false</on>
+			<Str sr="arg0" ve="3">%response</Str>
+			<Str sr="arg1" ve="3">%out.candidates.content.parts.text</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act32" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%response</Str>
+			<Str sr="arg1" ve="3">%gemini_text</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act33" ve="7">
+			<code>410</code>
+			<label>set conversation model. push ai</label>
+			<Str sr="arg0" ve="3">%conversation</Str>
+			<Str sr="arg1" ve="3">Ai: %response</Str>
+			<Int sr="arg2" val="1"/>
+			<Int sr="arg3" val="1"/>
+		</Action>
+		<Action sr="act34" ve="7">
+			<code>410</code>
+			<label>set model responses</label>
+			<Str sr="arg0" ve="3">%jsonPath</Str>
+			<Str sr="arg1" ve="3">     , {
+            "role": "model",
+            "parts": [
+                {
+                    "text": "%response"
+                }
+            ]
+        },</Str>
+			<Int sr="arg2" val="1"/>
+			<Int sr="arg3" val="1"/>
+		</Action>
+		<Action sr="act35" ve="7">
+			<code>126</code>
+			<Str sr="arg0" ve="3">%response</Str>
+			<Int sr="arg1" val="1"/>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Str sr="arg4" ve="3"/>
+			<ConditionList sr="if">
+				<bool0>And</bool0>
+				<Condition sr="c0" ve="3">
+					<lhs>%par1</lhs>
+					<op>12</op>
+					<rhs></rhs>
+				</Condition>
+				<Condition sr="c1" ve="3">
+					<lhs>%par2</lhs>
+					<op>13</op>
+					<rhs></rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act36" ve="7">
+			<code>37</code>
+			<coll>false</coll>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%par1</lhs>
+					<op>13</op>
+					<rhs></rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act37" ve="7">
+			<code>377</code>
+			<Bundle sr="arg0">
+				<Vals sr="val">
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES>&lt;StringArray sr=""&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;%td_button
+Button
+The label of the button that was clicked&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;&lt;/StringArray&gt;</net.dinglisch.android.tasker.RELEVANT_VARIABLES>
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>[Ljava.lang.String;</net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>
+				</Vals>
+			</Bundle>
+			<Str sr="arg1" ve="3">Responses</Str>
+			<Str sr="arg2" ve="3">%gemini_text</Str>
+			<Str sr="arg3" ve="3">Replay</Str>
+			<Str sr="arg4" ve="3"/>
+			<Str sr="arg5" ve="3">Cancel</Str>
+			<Int sr="arg6" val="30"/>
+			<Int sr="arg7" val="0"/>
+			<Str sr="arg8" ve="3"/>
+			<Str sr="arg9" ve="3"/>
+		</Action>
+		<Action sr="act38" ve="7">
+			<code>135</code>
+			<Int sr="arg0" val="1"/>
+			<Int sr="arg1" val="1"/>
+			<Str sr="arg2" ve="3">start chat</Str>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%td_button</lhs>
+					<op>2</op>
+					<rhs>Replay</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act39" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act4" ve="7">
+			<code>342</code>
+			<Int sr="arg0" val="5"/>
+			<Str sr="arg1" ve="3">%jsonPath</Str>
+			<Str sr="arg2" ve="3">%json</Str>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="1"/>
+		</Action>
+		<Action sr="act40" ve="7">
+			<code>130</code>
+			<Str sr="arg0" ve="3">Gemini Ai Conversation</Str>
+			<Int sr="arg1">
+				<var>%priority</var>
+			</Int>
+			<Int sr="arg10" val="1"/>
+			<Str sr="arg2" ve="3">conversation</Str>
+			<Str sr="arg3" ve="3"/>
+			<Str sr="arg4" ve="3">%response</Str>
+			<Int sr="arg5" val="0"/>
+			<Int sr="arg6" val="0"/>
+			<Str sr="arg7" ve="3"/>
+			<Int sr="arg8" val="0"/>
+			<Int sr="arg9" val="0"/>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%par2</lhs>
+					<op>2</op>
+					<rhs>conversation</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act41" ve="7">
+			<code>126</code>
+			<Str sr="arg0" ve="3">%response</Str>
+			<Int sr="arg1" val="1"/>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Str sr="arg4" ve="3"/>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%par2</lhs>
+					<op>12</op>
+					<rhs></rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act5" ve="7">
+			<code>37</code>
+			<coll>false</coll>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%par1</lhs>
+					<op>13</op>
+					<rhs></rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act6" ve="7">
+			<code>37</code>
+			<coll>false</coll>
+			<ConditionList sr="if">
+				<bool0>Or</bool0>
+				<Condition sr="c0" ve="3">
+					<lhs>%json</lhs>
+					<op>2</op>
+					<rhs>true</rhs>
+				</Condition>
+				<Condition sr="c1" ve="3">
+					<lhs>%conv</lhs>
+					<op>2</op>
+					<rhs>true</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act7" ve="7">
+			<code>377</code>
+			<Bundle sr="arg0">
+				<Vals sr="val">
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES>&lt;StringArray sr=""&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;%td_button
+Button
+The label of the button that was clicked&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;&lt;/StringArray&gt;</net.dinglisch.android.tasker.RELEVANT_VARIABLES>
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>[Ljava.lang.String;</net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>
+				</Vals>
+			</Bundle>
+			<Str sr="arg1" ve="3">Old chat founded</Str>
+			<Str sr="arg2" ve="3">your old conversion is found.
+Do you want to delete it or continue?</Str>
+			<Str sr="arg3" ve="3">Continue</Str>
+			<Str sr="arg4" ve="3">Delete</Str>
+			<Str sr="arg5" ve="3">Cancel</Str>
+			<Int sr="arg6" val="30"/>
+			<Int sr="arg7" val="0"/>
+			<Str sr="arg8" ve="3"/>
+			<Str sr="arg9" ve="3"/>
+		</Action>
+		<Action sr="act8" ve="7">
+			<code>37</code>
+			<coll>false</coll>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%td_button</lhs>
+					<op>2</op>
+					<rhs>Delete</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act9" ve="7">
+			<code>406</code>
+			<Str sr="arg0" ve="3">%jsonPath</Str>
+			<Int sr="arg1" val="0"/>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="1"/>
+		</Action>
+	</Task>
+	<Task sr="task612">
+		<cdate>1727008755751</cdate>
+		<edate>1773315159204</edate>
+		<id>612</id>
+		<nme>Setup API Key</nme>
+		<pri>100</pri>
+		<Action sr="act0" ve="7">
+			<code>360</code>
+			<on>false</on>
+			<Bundle sr="arg0">
+				<Vals sr="val">
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES>&lt;StringArray sr=""&gt;&lt;_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;%input
+Input
+The text that was inserted in the dialog&lt;/_array_net.dinglisch.android.tasker.RELEVANT_VARIABLES0&gt;&lt;/StringArray&gt;</net.dinglisch.android.tasker.RELEVANT_VARIABLES>
+					<net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>[Ljava.lang.String;</net.dinglisch.android.tasker.RELEVANT_VARIABLES-type>
+				</Vals>
+			</Bundle>
+			<Str sr="arg1" ve="3">Gemini Api</Str>
+			<Str sr="arg2" ve="3">enter your gemini api key here</Str>
+			<Str sr="arg3" ve="3"/>
+			<Int sr="arg4" val="30"/>
+			<Str sr="arg5" ve="3"/>
+			<Int sr="arg6" val="0"/>
+			<Int sr="arg7" val="0"/>
+			<Str sr="arg8" ve="3"/>
+		</Action>
+		<Action sr="act1" ve="7">
+			<code>547</code>
+			<on>false</on>
+			<Str sr="arg0" ve="3">%api</Str>
+			<Str sr="arg1" ve="3">%input</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Img sr="icn" ve="2">
+			<nme>mw_communication_vpn_key</nme>
+			<tint>-1</tint>
+		</Img>
+	</Task>
+	<Task sr="task613">
+		<cdate>1722786568502</cdate>
+		<edate>1773315161712</edate>
+		<id>613</id>
+		<nme>Start AIMenu</nme>
+		<pri>100</pri>
+		<Action sr="act0" ve="7">
+			<code>130</code>
+			<Str sr="arg0" ve="3">Clear Old Chat</Str>
+			<Int sr="arg1">
+				<var>%priority</var>
+			</Int>
+			<Int sr="arg10" val="1"/>
+			<Str sr="arg2" ve="3"/>
+			<Str sr="arg3" ve="3"/>
+			<Str sr="arg4" ve="3"/>
+			<Int sr="arg5" val="0"/>
+			<Int sr="arg6" val="0"/>
+			<Str sr="arg7" ve="3"/>
+			<Int sr="arg8" val="0"/>
+			<Int sr="arg9" val="0"/>
+		</Action>
+		<Action sr="act1" ve="7">
+			<code>549</code>
+			<Str sr="arg0" ve="3">%RETURN</Str>
+			<Int sr="arg1" val="0"/>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+		</Action>
+		<Action sr="act2" ve="7">
+			<code>49</code>
+			<Str sr="arg0" ve="3">USDS's Gemini MOD</Str>
+		</Action>
+		<Action sr="act3" ve="7">
+			<code>47</code>
+			<Str sr="arg0" ve="3">USDS's Gemini MOD</Str>
+			<Int sr="arg1" val="3"/>
+			<Int sr="arg10" val="1"/>
+			<Int sr="arg2" val="108"/>
+			<Int sr="arg3" val="200"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="0"/>
+			<Int sr="arg6" val="0"/>
+			<Int sr="arg7" val="1"/>
+			<Int sr="arg8" val="1"/>
+			<Int sr="arg9" val="1"/>
+		</Action>
+		<Img sr="icn" ve="2">
+			<nme>hl_aaa_ext_android</nme>
+		</Img>
+	</Task>
+	<Task sr="task614">
+		<cdate>1726675671345</cdate>
+		<edate>1726675671345</edate>
+		<id>614</id>
+		<pri>102</pri>
+		<Action sr="act0" ve="7">
+			<code>130</code>
+			<Str sr="arg0" ve="3">AiMenuTriggred</Str>
+			<Int sr="arg1">
+				<var>%priority</var>
+			</Int>
+			<Int sr="arg10" val="1"/>
+			<Str sr="arg2" ve="3">%url</Str>
+			<Str sr="arg3" ve="3"/>
+			<Str sr="arg4" ve="3"/>
+			<Int sr="arg5" val="0"/>
+			<Int sr="arg6" val="0"/>
+			<Str sr="arg7" ve="3"/>
+			<Int sr="arg8" val="0"/>
+			<Int sr="arg9" val="0"/>
+		</Action>
+	</Task>
+	<Task sr="task615">
+		<cdate>1726675714479</cdate>
+		<edate>1773315163289</edate>
+		<id>615</id>
+		<nme>AiMenuTriggred</nme>
+		<pri>100</pri>
+		<Action sr="act0" ve="7">
+			<code>549</code>
+			<Str sr="arg0" ve="3">%RETURN</Str>
+			<Int sr="arg1" val="0"/>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+		</Action>
+		<Action sr="act1" ve="7">
+			<code>548</code>
+			<on>false</on>
+			<Str sr="arg0" ve="3">%par1</Str>
+			<Int sr="arg1" val="0"/>
+			<Str sr="arg10" ve="3"/>
+			<Int sr="arg11" val="1"/>
+			<Int sr="arg12" val="0"/>
+			<Str sr="arg13" ve="3"/>
+			<Int sr="arg14" val="0"/>
+			<Str sr="arg15" ve="3"/>
+			<Int sr="arg2" val="0"/>
+			<Str sr="arg3" ve="3"/>
+			<Str sr="arg4" ve="3"/>
+			<Str sr="arg5" ve="3"/>
+			<Str sr="arg6" ve="3"/>
+			<Str sr="arg7" ve="3"/>
+			<Str sr="arg8" ve="3"/>
+			<Int sr="arg9" val="1"/>
+		</Action>
+		<Action sr="act10" ve="7">
+			<code>43</code>
+		</Action>
+		<Action sr="act11" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%prompt</Str>
+			<Str sr="arg1" ve="3">%prompt(2)</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act12" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act13" ve="7">
+			<code>548</code>
+			<on>false</on>
+			<Str sr="arg0" ve="3">%prompt</Str>
+			<Int sr="arg1" val="0"/>
+			<Str sr="arg10" ve="3"/>
+			<Int sr="arg11" val="1"/>
+			<Int sr="arg12" val="0"/>
+			<Str sr="arg13" ve="3"/>
+			<Int sr="arg14" val="0"/>
+			<Str sr="arg15" ve="3"/>
+			<Int sr="arg2" val="0"/>
+			<Str sr="arg3" ve="3"/>
+			<Str sr="arg4" ve="3"/>
+			<Str sr="arg5" ve="3"/>
+			<Str sr="arg6" ve="3"/>
+			<Str sr="arg7" ve="3"/>
+			<Str sr="arg8" ve="3"/>
+			<Int sr="arg9" val="1"/>
+		</Action>
+		<Action sr="act14" ve="7">
+			<code>130</code>
+			<Str sr="arg0" ve="3">Gemini Continuous Chat</Str>
+			<Int sr="arg1">
+				<var>%priority</var>
+			</Int>
+			<Int sr="arg10" val="1"/>
+			<Str sr="arg2" ve="3">%prompt</Str>
+			<Str sr="arg3" ve="3">conversation</Str>
+			<Str sr="arg4" ve="3">%response</Str>
+			<Int sr="arg5" val="0"/>
+			<Int sr="arg6" val="0"/>
+			<Str sr="arg7" ve="3"/>
+			<Int sr="arg8" val="0"/>
+			<Int sr="arg9" val="0"/>
+		</Action>
+		<Action sr="act15" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%RETURN</Str>
+			<Str sr="arg1" ve="3">%response</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act16" ve="7">
+			<code>38</code>
+		</Action>
+		<Action sr="act2" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%prompt</Str>
+			<Str sr="arg1" ve="3">%par1</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+		<Action sr="act3" ve="7">
+			<code>590</code>
+			<Str sr="arg0" ve="3">%prompt</Str>
+			<Str sr="arg1" ve="3">:::</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+		</Action>
+		<Action sr="act4" ve="7">
+			<code>37</code>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%prompt(1)</lhs>
+					<op>2</op>
+					<rhs>copy</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act5" ve="7">
+			<code>105</code>
+			<Str sr="arg0" ve="3">%prompt(2)</Str>
+			<Int sr="arg1" val="0"/>
+			<Str sr="arg2" ve="3"/>
+			<Int sr="arg3" val="0"/>
+		</Action>
+		<Action sr="act6" ve="7">
+			<code>137</code>
+			<Int sr="arg0" val="0"/>
+			<Str sr="arg1" ve="3"/>
+		</Action>
+		<Action sr="act7" ve="7">
+			<code>43</code>
+		</Action>
+		<Action sr="act8" ve="7">
+			<code>37</code>
+			<coll>true</coll>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%prompt(3)</lhs>
+					<op>12</op>
+					<rhs></rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act9" ve="7">
+			<code>547</code>
+			<Str sr="arg0" ve="3">%prompt</Str>
+			<Str sr="arg1" ve="3">%prompt(2)
+
+%prompt(3)</Str>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Int sr="arg4" val="0"/>
+			<Int sr="arg5" val="3"/>
+			<Int sr="arg6" val="1"/>
+		</Action>
+	</Task>
+	<Task sr="task616">
+		<cdate>1698897786430</cdate>
+		<edate>1773315123423</edate>
+		<id>616</id>
+		<nme>Gemini Ai Conversation</nme>
+		<pri>100</pri>
+		<Action sr="act0" ve="7">
+			<code>417</code>
+			<Str sr="arg0" ve="3">Tasker/TextFile/AI/LOG/ContinueChat/conversation.txt</Str>
+			<Str sr="arg1" ve="3">%data</Str>
+			<Int sr="arg2" val="1"/>
+		</Action>
+		<Action sr="act1" ve="7">
+			<code>126</code>
+			<Str sr="arg0" ve="3">%data</Str>
+			<Int sr="arg1" val="1"/>
+			<Int sr="arg2" val="0"/>
+			<Int sr="arg3" val="0"/>
+			<Str sr="arg4" ve="3"/>
+			<ConditionList sr="if">
+				<Condition sr="c0" ve="3">
+					<lhs>%par1</lhs>
+					<op>2</op>
+					<rhs>conversation</rhs>
+				</Condition>
+			</ConditionList>
+		</Action>
+		<Action sr="act2" ve="7">
+			<code>548</code>
+			<Str sr="arg0" ve="3">%data</Str>
+			<Int sr="arg1" val="0"/>
+			<Str sr="arg10" ve="3"/>
+			<Int sr="arg11" val="1"/>
+			<Int sr="arg12" val="0"/>
+			<Str sr="arg13" ve="3"/>
+			<Int sr="arg14" val="0"/>
+			<Str sr="arg15" ve="3"/>
+			<Int sr="arg2" val="1"/>
+			<Str sr="arg3" ve="3"/>
+			<Str sr="arg4" ve="3"/>
+			<Str sr="arg5" ve="3"/>
+			<Str sr="arg6" ve="3"/>
+			<Str sr="arg7" ve="3"/>
+			<Str sr="arg8" ve="3"/>
+			<Int sr="arg9" val="1"/>
+		</Action>
+	</Task>
+</TaskerData>
